@@ -1,6 +1,6 @@
 {
-  "version_minimum": "1.9.0",
-  "version_latest": "1.9.0",
-  "download_url": "https://raw.githubusercontent.com/Blmcrx/blmcrx.github.io/main/blm/BLM_SAP.zip?v=1.9.0",
-  "notes": "Version actuelle."
+  "version_minimum": "2.7.0",
+  "version_latest": "2.7.0",
+  "download_url": "https://raw.githubusercontent.com/Blmcrx/blmcrx.github.io/main/blm/BLM_SAP.zip?v=2.7.0",
+  "notes": "v2.7.0 : confirmation, planification et Répartir améliorés."
 }
